@@ -1,0 +1,28 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "personal-investment-marketplace",
+  "description": "A focused marketplace for personal-investment skills — currently the personal-investment plugin (broker CSV import, portfolio analysis with ETF look-through and benchmarks, five-guru second-opinion reviews).",
+  "owner": {
+    "name": "Chao Zhong"
+  },
+  "plugins": [
+    {
+      "name": "personal-investment",
+      "description": "Analyze your personal brokerage history (Revolut, Degiro, generic CSV), enrich with live market data, produce structured analysis with ETF look-through and benchmark comparison, and optionally get a five-guru second opinion (Maggiulli, Housel, Collins, Bernstein, Sethi). Persists to Notion plus local backup so next time you import a statement, the skill builds on prior state.",
+      "author": {
+        "name": "Chao Zhong"
+      },
+      "category": "finance",
+      "source": ".",
+      "homepage": "https://github.com/zcciao/personal-investment",
+      "keywords": [
+        "investment",
+        "portfolio",
+        "personal-finance",
+        "revolut",
+        "degiro",
+        "notion"
+      ]
+    }
+  ]
+}

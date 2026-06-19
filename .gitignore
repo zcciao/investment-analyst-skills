@@ -1,0 +1,26 @@
+# Private test fixtures and eval artifacts
+**/evals/
+**/portfolio_state/
+
+# Python build artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# OS clutter
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Personal data — defense in depth
+*.csv
+*.parquet
+*.xlsx
+!skills/**/SKILL.md

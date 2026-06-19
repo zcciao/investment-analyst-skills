@@ -1,0 +1,29 @@
+{
+  "name": "personal-investment",
+  "version": "0.1.0",
+  "description": "Analyze your personal brokerage history (Revolut, Degiro, generic CSV), enrich with live market data, produce structured analysis with ETF look-through and benchmark comparison, and optionally get a five-guru second opinion (Maggiulli, Housel, Collins, Bernstein, Sethi). Persists to Notion plus local backup so next time you import a statement, the skill builds on prior state.",
+  "author": {
+    "name": "Chao Zhong"
+  },
+  "homepage": "https://github.com/zcciao/personal-investment",
+  "repository": "https://github.com/zcciao/personal-investment",
+  "license": "MIT",
+  "keywords": [
+    "investment",
+    "portfolio",
+    "personal-finance",
+    "revolut",
+    "degiro",
+    "notion"
+  ],
+  "skills": [
+    {
+      "name": "investment-assistant",
+      "path": "skills/investment-assistant"
+    },
+    {
+      "name": "guru-review",
+      "path": "skills/guru-review"
+    }
+  ]
+}
